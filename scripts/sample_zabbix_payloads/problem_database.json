@@ -1,0 +1,10 @@
+{
+  "host": "DB-PG-01",
+  "trigger": "PostgreSQL connections above threshold",
+  "severity": "High",
+  "timestamp": "2026-06-18 10:50:00",
+  "event_id": "1005",
+  "status": "PROBLEM",
+  "item_name": "Active connections",
+  "item_value": "94%"
+}

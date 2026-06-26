@@ -1,0 +1,10 @@
+{
+  "host": "WEB-02",
+  "trigger": "Memory usage high",
+  "severity": "Warning",
+  "timestamp": "2026-06-18 10:40:00",
+  "event_id": "1003",
+  "status": "PROBLEM",
+  "item_name": "Memory usage",
+  "item_value": "87%"
+}

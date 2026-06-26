@@ -1,0 +1,10 @@
+{
+  "host": "DB-01",
+  "trigger": "Host is unavailable by ICMP ping",
+  "severity": "Disaster",
+  "timestamp": "2026-06-18 10:45:00",
+  "event_id": "1004",
+  "status": "PROBLEM",
+  "item_name": "ICMP ping status",
+  "item_value": "Unreachable"
+}

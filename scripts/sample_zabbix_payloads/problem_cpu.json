@@ -1,0 +1,10 @@
+{
+  "host": "APP-01",
+  "trigger": "CPU utilization high",
+  "severity": "Average",
+  "timestamp": "2026-06-18 10:35:00",
+  "event_id": "1002",
+  "status": "PROBLEM",
+  "item_name": "CPU utilization",
+  "item_value": "92%"
+}

@@ -1,0 +1,10 @@
+{
+  "host": "SRV-FILE-01",
+  "trigger": "Disk space low on C:",
+  "severity": "High",
+  "timestamp": "2026-06-18 11:00:00",
+  "event_id": "1001",
+  "status": "RESOLVED",
+  "item_name": "Free disk space on C:",
+  "item_value": "30%"
+}

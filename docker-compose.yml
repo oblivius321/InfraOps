@@ -1,0 +1,43 @@
+services:
+  infraops-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: infraops-api
+    restart: unless-stopped
+    init: true
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://localhost:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-infraops-ai}
+      OLLAMA_TIMEOUT: ${OLLAMA_TIMEOUT:-60}
+      LLM_ENABLED: ${LLM_ENABLED:-true}
+      ZABBIX_WEBHOOK_TOKEN: ${ZABBIX_WEBHOOK_TOKEN:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5).read()
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    networks:
+      - infraops-net
+
+networks:
+  infraops-net:
+    name: infraops-net
+    driver: bridge
