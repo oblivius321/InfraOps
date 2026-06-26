@@ -102,7 +102,7 @@ function DonutChart({ data, title }) {
     ctx.clearRect(0, 0, rect.width, rect.height)
 
     let angle = -Math.PI / 2
-    entries.forEach(([label, val], i) => {
+    entries.forEach(([_label, val], i) => {
       const slice = (val / total) * Math.PI * 2
       ctx.beginPath()
       ctx.arc(cx, cy, r, angle, angle + slice)

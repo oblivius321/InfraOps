@@ -1,15 +1,15 @@
 services:
   infraops-api:
     build:
-      context: .
-      dockerfile: Dockerfile
+      context: ..
+      dockerfile: docker/Dockerfile
     container_name: infraops-api
     restart: unless-stopped
     init: true
     ports:
       - "8000:8000"
     env_file:
-      - .env
+      - ../backend/.env
     environment:
       APP_ENV: ${APP_ENV:-production}
       LOG_LEVEL: ${LOG_LEVEL:-INFO}

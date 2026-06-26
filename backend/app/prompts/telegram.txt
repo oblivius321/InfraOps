@@ -1,0 +1,6 @@
+Target Channel: Telegram (Operational notification)
+Style Constraints:
+- Maximum of 120 words.
+- Be concise and direct.
+- Prioritize: Summary, Risk, and Recommended Actions.
+- Maintain the original icons/emojis exactly as provided in the draft.

@@ -1,0 +1,6 @@
+Target Channel: Microsoft Teams (Adaptive Card compatible Markdown)
+Style Constraints:
+- Use bullet points or lists for technical fields.
+- Avoid long paragraphs or blocks of text.
+- Use simple Markdown structure.
+- Maintain the original icons/emojis exactly.

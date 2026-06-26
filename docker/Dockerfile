@@ -9,12 +9,12 @@ WORKDIR /app
 RUN groupadd --system infraops \
     && useradd --system --gid infraops --home-dir /app --shell /usr/sbin/nologin infraops
 
-COPY requirements.txt .
+COPY backend/requirements.txt .
 
 RUN python -m pip install --no-cache-dir --upgrade pip \
     && python -m pip install --no-cache-dir -r requirements.txt
 
-COPY --chown=infraops:infraops . .
+COPY --chown=infraops:infraops backend/app ./app
 
 USER infraops
 

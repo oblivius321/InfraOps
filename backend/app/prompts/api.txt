@@ -1,0 +1,5 @@
+Target Channel: API JSON Response
+Style Constraints:
+- Keep the JSON format identical.
+- Ensure the keys and structure are not modified.
+- Improve only the text descriptions inside the JSON fields without breaking format.

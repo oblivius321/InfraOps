@@ -1,0 +1,7 @@
+Target Channel: Technical PDF Report
+Style Constraints:
+- Use formal and technical language in Brazilian Portuguese.
+- Write in complete, grammatically sound paragraphs.
+- Maintain an executive, analytical tone.
+- Do not use colloquial terms.
+- Keep the overall structure with section numbers (e.g. 1., 2., 3.).

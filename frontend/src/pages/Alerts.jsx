@@ -3,7 +3,7 @@ import { fetchAlerts } from '../api'
 
 const RISK_LEVELS = ['all', 'critical', 'high', 'medium', 'low']
 
-export default function Alerts({ showToast }) {
+export default function Alerts() {
   const [alerts, setAlerts] = useState([])
   const [filter, setFilter] = useState('all')
   const [search, setSearch] = useState('')
@@ -16,10 +16,12 @@ export default function Alerts({ showToast }) {
     } catch { /* empty */ }
   }
 
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => { loadAlerts() }, [filter, search])
   useEffect(() => {
     const interval = setInterval(loadAlerts, 10000)
     return () => clearInterval(interval)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filter, search])
 
   const formatTime = (iso) => {

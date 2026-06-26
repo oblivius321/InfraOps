@@ -34,7 +34,7 @@ export default function Settings({ showToast }) {
       const result = await updateSettings(settings)
       setSettings(result)
       showToast('Configurações salvas com sucesso!')
-    } catch (err) {
+    } catch {
       showToast('Falha ao salvar configurações.', true)
     } finally {
       setSaving(false)
@@ -46,7 +46,7 @@ export default function Settings({ showToast }) {
       try {
         await clearSystemData()
         showToast('Dados limpos com sucesso!')
-      } catch (err) {
+      } catch {
         showToast('Erro ao limpar dados.', true)
       }
     }
@@ -60,7 +60,7 @@ export default function Settings({ showToast }) {
           setSettings(response.settings)
         }
         showToast('Configurações restauradas!')
-      } catch (err) {
+      } catch {
         showToast('Erro ao restaurar configurações.', true)
       }
     }

@@ -1,0 +1,6 @@
+Target Channel: NOC Dashboard Feed
+Style Constraints:
+- Extremely concise text.
+- Strictly NO emojis or icons.
+- NO conversational introductions or meta-commentary (just the fields).
+- Keep it compact and professional.

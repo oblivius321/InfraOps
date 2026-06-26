@@ -14,10 +14,12 @@ export default function Incidents({ showToast }) {
     } catch { /* empty */ }
   }
 
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => { loadIncidents() }, [filter])
   useEffect(() => {
     const interval = setInterval(loadIncidents, 10000)
     return () => clearInterval(interval)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filter])
 
   const handleAcknowledge = async (id) => {
